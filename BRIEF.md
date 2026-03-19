@@ -1,0 +1,1 @@
+Analyse the impact of AI-driven automation on US labor markets in 2026: which sectors face the greatest displacement risk, how are wages and employment trends shifting, and what policy responses are emerging.
